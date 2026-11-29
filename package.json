@@ -1,0 +1,35 @@
+{
+  "name": "com.lucaslee.korean-idle-toolkit",
+  "version": "1.0.0",
+  "displayName": "Korean Idle Toolkit",
+  "description": "Small, dependency-free helpers for Korean mobile and idle games: Korean big-number formatting (만/억/조/경/해), Unicode-safe nickname validation, crash-safe save files and a one-line screen fade.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "keywords": [
+    "korean",
+    "idle",
+    "incremental",
+    "number format",
+    "nickname",
+    "save",
+    "fade"
+  ],
+  "author": {
+    "name": "Lucas Lee",
+    "url": "https://github.com/lucaslee-dev"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Shows every helper in one script.",
+      "path": "Samples~/Demo"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucaslee-dev/korean-idle-toolkit.git"
+  }
+}
