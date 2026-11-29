@@ -1,0 +1,6 @@
+{
+    "name": "KoreanIdleToolkit",
+    "rootNamespace": "KoreanIdleToolkit",
+    "references": ["Unity.ugui"],
+    "autoReferenced": true
+}
